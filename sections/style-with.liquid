@@ -1,0 +1,131 @@
+<style>
+.mv-look-strip{
+  padding:24px 0 10px;
+}
+.mv-look-head{
+  text-align:center;
+  margin:0 0 14px;
+  padding:0 16px;
+}
+.mv-look-head h2{
+  margin:0;
+  font-size:18px;
+  line-height:1.1;
+  letter-spacing:.08em;
+  font-weight:500;
+  text-transform:uppercase;
+}
+.mv-look-head p{
+  margin:5px 0 0;
+  font-size:11px;
+  line-height:1.4;
+  opacity:.68;
+}
+.mv-look-row{
+  display:flex;
+  gap:8px;
+  overflow-x:auto;
+  padding:0 12px 8px;
+  scroll-snap-type:x mandatory;
+  -webkit-overflow-scrolling:touch;
+}
+.mv-look-row::-webkit-scrollbar{
+  display:none;
+}
+.mv-look-card{
+  flex:0 0 102px;
+  min-width:102px;
+  scroll-snap-align:start;
+}
+.mv-look-img{
+  position:relative;
+  aspect-ratio:3/4;
+  overflow:hidden;
+  border-radius:12px;
+  background:#f6f6f6;
+  box-shadow:0 1px 8px rgba(0,0,0,.05);
+}
+.mv-look-img img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+  transition:transform .45s ease;
+}
+.mv-look-card:hover .mv-look-img img{
+  transform:scale(1.04);
+}
+.mv-look-cap{
+  margin-top:6px;
+  font-size:10px;
+  line-height:1.3;
+  opacity:.75;
+  text-align:center;
+  letter-spacing:.02em;
+}
+</style>
+
+<div class="mv-look-strip">
+  <div class="mv-look-head">
+    <h2>{{ section.settings.heading }}</h2>
+    <p>{{ section.settings.subheading }}</p>
+  </div>
+
+  <div class="mv-look-row">
+    {% for block in section.blocks %}
+      {% if block.settings.image != blank %}
+        <div class="mv-look-card" {{ block.shopify_attributes }}>
+          <div class="mv-look-img">
+            {{ block.settings.image | image_url: width: 900 | image_tag: loading: 'lazy', alt: block.settings.caption }}
+          </div>
+          <div class="mv-look-cap">{{ block.settings.caption }}</div>
+        </div>
+      {% endif %}
+    {% endfor %}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Styled look strip",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Styled in Ralph"
+    },
+    {
+      "type": "text",
+      "id": "subheading",
+      "label": "Subheading",
+      "default": "Vintage inspiration, worn our way."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "look",
+      "name": "Look",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "caption",
+          "label": "Caption",
+          "default": "Relaxed layers"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 10,
+  "presets": [
+    {
+      "name": "Styled look strip"
+    }
+  ]
+}
+{% endschema %}

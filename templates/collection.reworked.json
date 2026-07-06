@@ -1,0 +1,454 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_banner_VFdmUQ": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_pgcUVN": {
+          "type": "heading",
+          "settings": {
+            "heading": "Reworked for everyday wear.",
+            "heading_size": "h2"
+          }
+        },
+        "text_daR367": {
+          "type": "text",
+          "settings": {
+            "text": "Bringing new life to discarded garments, our Reworked range has been thoughtfully designed and hand crafted into everyday essentials both statements and staples.",
+            "text_style": "body"
+          }
+        },
+        "buttons_GNap8A": {
+          "type": "buttons",
+          "disabled": true,
+          "settings": {
+            "button_label_1": "Button label",
+            "button_link_1": "",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_pgcUVN",
+        "text_daR367",
+        "buttons_GNap8A"
+      ],
+      "custom_css": [
+        "@media (min-width: 750px) {.banner {height: 0vh !important; }}",
+        "@media (max-width: 750px) {.banner {height: 60vh !important; }}",
+        ".banner__heading {margin: 0 !important; line-height: 1 !important;}",
+        ".banner__text {margin: 0 !important; line-height: 1.15 !important;}",
+        ".banner__box > * + * {margin-top: 4px !important;}",
+        ".banner__box {gap: 0 !important;}"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/IMG_0729_2.jpg",
+        "image_overlay_opacity": 20,
+        "image_height": "medium",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "scheme-2",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "banner": {
+      "type": "main-collection-banner",
+      "disabled": true,
+      "custom_css": [
+        ".collection-hero__title {font-size: 130% !important; text-align: center !important; width: 100%; margin: 0 auto 9px !important; padding-top: 5px !important;}",
+        ".collection-hero__description,.collection__description,.collection-hero .rte,.mod-collection-desc {font-size: 85% !important; font-weight: 400 !important; text-align: center !important; max-width: 720px; margin: 5px auto 15px !important; padding-top: 0 !important;}"
+      ],
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": false,
+        "color_scheme": "background-1"
+      }
+    },
+    "7e41a78c-e9ed-4619-87db-5a18663b321e": {
+      "type": "newsletter",
+      "blocks": {
+        "template--15558923157690__7e41a78c-e9ed-4619-87db-5a18663b321e-heading-1": {
+          "type": "heading",
+          "settings": {
+            "heading": "Sorry we are currently  out of stock :(",
+            "heading_size": "h1"
+          }
+        },
+        "template--15558923157690__7e41a78c-e9ed-4619-87db-5a18663b321e-paragraph-1": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p><strong>Be the first to know when our next Carhartt sling restock goes live</strong>!</p>"
+          }
+        },
+        "template--15558923157690__7e41a78c-e9ed-4619-87db-5a18663b321e-email_form-1": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "template--15558923157690__7e41a78c-e9ed-4619-87db-5a18663b321e-heading-1",
+        "template--15558923157690__7e41a78c-e9ed-4619-87db-5a18663b321e-paragraph-1",
+        "template--15558923157690__7e41a78c-e9ed-4619-87db-5a18663b321e-email_form-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "color_scheme": "background-2",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 20
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "products_per_page": 24,
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "color_scheme": "",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "standard",
+        "enable_filtering": true,
+        "filter_type": "horizontal",
+        "enable_sorting": true,
+        "padding_top": 0,
+        "padding_bottom": 36
+      }
+    },
+    "style_with_XM8inR": {
+      "type": "style-with",
+      "blocks": {
+        "look_YLQQki": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/IMG_6976.heic",
+            "caption": "errands"
+          }
+        },
+        "look_chemRx": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/IMG_7997.heic",
+            "caption": "matching"
+          }
+        },
+        "look_FFP39Y": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/IMG_1683.heic",
+            "caption": "cosy"
+          }
+        },
+        "look_rdD6Ec": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/IMG_8400.heic",
+            "caption": "city errands"
+          }
+        },
+        "look_h4XUTN": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/IMG_8496.heic",
+            "caption": "coffee run"
+          }
+        },
+        "look_jbGTGG": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/IMG_3962.heic",
+            "caption": "airport fits"
+          }
+        },
+        "look_n47Tpw": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/IMG_6938.heic",
+            "caption": "off duty"
+          }
+        },
+        "look_Kpfx4z": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/IMG_1937.heic",
+            "caption": "his & hers"
+          }
+        },
+        "look_UnPdiY": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/IMG_3343_6f56724f-6fad-4c90-96fb-ce85478547cc.jpg",
+            "caption": "cool girl"
+          }
+        },
+        "look_iXDMWP": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/IMG_6909.heic",
+            "caption": "on the go"
+          }
+        }
+      },
+      "block_order": [
+        "look_YLQQki",
+        "look_chemRx",
+        "look_FFP39Y",
+        "look_rdD6Ec",
+        "look_h4XUTN",
+        "look_jbGTGG",
+        "look_n47Tpw",
+        "look_Kpfx4z",
+        "look_UnPdiY",
+        "look_iXDMWP"
+      ],
+      "name": "Styled look strip",
+      "settings": {
+        "heading": "style guide",
+        "subheading": "For every occasion"
+      }
+    },
+    "rich_text_AAkNBz": {
+      "type": "rich-text",
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-1",
+        "full_width": true,
+        "padding_top": 8,
+        "padding_bottom": 20
+      }
+    },
+    "177635995955178773": {
+      "type": "apps",
+      "blocks": {
+        "loox_reviews_loox_snippets_widget_8xxXFx": {
+          "type": "shopify://apps/loox-reviews/blocks/loox-snippets-widget/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
+          "settings": {
+            "reviews-type": "product-reviews",
+            "reviews-limit": 10,
+            "alignment": "center",
+            "max-width": "",
+            "color-scheme": "default",
+            "shadow": "",
+            "show-rating": true,
+            "show-image": true,
+            "hide-arrows-mobile": false,
+            "font-size": 13,
+            "show-border": false,
+            "border-radius": 16,
+            "background-color": "#f5f5f5",
+            "text-color": "",
+            "name-color": "",
+            "rating-icon-color": "",
+            "border-color": "",
+            "shadow-color": "",
+            "product_selection": "reworked-carhartt-hobo"
+          }
+        }
+      },
+      "block_order": [
+        "loox_reviews_loox_snippets_widget_8xxXFx"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "rich_text_ULMHTq": {
+      "type": "rich-text",
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-1",
+        "full_width": true,
+        "padding_top": 44,
+        "padding_bottom": 20
+      }
+    },
+    "image_banner_qqJ9fU": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_QW36X9": {
+          "type": "heading",
+          "settings": {
+            "heading": "30,000+ items saved from landfills",
+            "heading_size": "h2"
+          }
+        }
+      },
+      "block_order": [
+        "heading_QW36X9"
+      ],
+      "custom_css": [
+        "@media (min-width: 750px) {.banner {height: 50vh !important; }}",
+        "@media (max-width: 750px) {.banner {height: 25vh !important; }}",
+        ".banner__heading {margin: 0 !important; line-height: 1 !important;}",
+        ".banner__text {margin: 0 !important; line-height: 1.15 !important;}",
+        ".banner__box > * + * {margin-top: 20px !important;}",
+        ".banner__box {gap: 0 !important;}"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/IMG_1237_2dc0ae64-ecc8-4f79-ae85-10e82747a1a2.jpg",
+        "image_overlay_opacity": 20,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-right",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "scheme-2",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "loox_gallery_card_section_Ckf8mF": {
+      "type": "loox-gallery-card-section",
+      "disabled": true,
+      "name": "Loox Cards Carousel",
+      "settings": {
+        "maxWidth": 1100,
+        "borderRadius": 8,
+        "itemsPerView": 4,
+        "mobileItemsPerView": 2,
+        "maxNumberOfCharacters": 100,
+        "imageRatio": "0.72",
+        "reviewerNameColor": "#000000",
+        "textColor": "#000000",
+        "itemBackgroundColor": "#ffffff",
+        "starsColor": "",
+        "starsBackgroundColor": "#ffffff",
+        "arrows_backgroundColor": "#ffffff",
+        "arrows_iconColor": "#9a9a9a",
+        "shadow": "offset-dark",
+        "border_active": false,
+        "border_width": 2,
+        "border_color": "#000000",
+        "productIds": "carhartt-jackie-brown"
+      }
+    },
+    "custom_liquid_d3GcFK": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "settings": {
+        "custom_liquid": "<style>\nvideo {\n    width: 110%;\n    height: auto;\n    display: block;\n    margin: 0 auto;\n}\n</style>\n\n<video muted autoplay playsinline loop>\n    <source src=\"https://cdn.shopify.com/videos/c/o/v/5e8b0ce7bf4541d180403959d12032be.mp4\" \n            type=\"video/mp4\">\n    <source src=\"https://cdn.shopify.com/videos/c/o/v/5e8b0ce7bf4541d180403959d12032be.mp4\" \n            type=\"video/mp4\">\n</video>",
+        "color_scheme": "background-1",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "ss_scrolling_announcement_bar_bny88d": {
+      "type": "ss-scrolling-announcement-bar",
+      "blocks": {
+        "text_dktDej": {
+          "type": "text",
+          "settings": {
+            "text": "Afterpay now available"
+          }
+        },
+        "text_BiK67y": {
+          "type": "text",
+          "settings": {
+            "text": "Worldwide shipping"
+          }
+        }
+      },
+      "block_order": [
+        "text_dktDej",
+        "text_BiK67y"
+      ],
+      "disabled": true,
+      "settings": {
+        "insert_css_class_target": ".header, .pageheader, .section-header, #announcement, .toolbar, .header__wrapper",
+        "text_size": 12,
+        "ss_font_family": "roboto_n4",
+        "link": "",
+        "animation_duration": 44,
+        "bg": "#ffffff",
+        "text_color": "#121212",
+        "hover_opacity": 85,
+        "padding_horizontal": 2,
+        "padding_vertical": 1.5
+      }
+    },
+    "1751039762a461d2c0": {
+      "type": "apps",
+      "blocks": {
+        "countdown_timer_essential_app_block_yn8i9x": {
+          "type": "shopify://apps/essential-countdown-timer/blocks/app-block/722378e8-5a70-4eae-aa89-9e44e8e9f6de",
+          "settings": {
+            "id": "clzaigo2418760919vure2lxf75"
+          }
+        }
+      },
+      "block_order": [
+        "countdown_timer_essential_app_block_yn8i9x"
+      ],
+      "disabled": true,
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "loox_gallery_card_section_q8ggtg": {
+      "type": "loox-gallery-card-section",
+      "disabled": true,
+      "name": "Loox Cards Carousel",
+      "settings": {
+        "maxWidth": 1100,
+        "borderRadius": 8,
+        "itemsPerView": 4,
+        "mobileItemsPerView": 1,
+        "maxNumberOfCharacters": 100,
+        "imageRatio": "0.72",
+        "reviewerNameColor": "#000000",
+        "textColor": "#000000",
+        "itemBackgroundColor": "#ffffff",
+        "starsColor": "",
+        "starsBackgroundColor": "#ffffff",
+        "arrows_backgroundColor": "#ffffff",
+        "arrows_iconColor": "#9a9a9a",
+        "shadow": "offset-dark",
+        "border_active": false,
+        "border_width": 2,
+        "border_color": "#000000",
+        "productIds": ""
+      }
+    }
+  },
+  "order": [
+    "image_banner_VFdmUQ",
+    "banner",
+    "7e41a78c-e9ed-4619-87db-5a18663b321e",
+    "product-grid",
+    "style_with_XM8inR",
+    "rich_text_AAkNBz",
+    "177635995955178773",
+    "rich_text_ULMHTq",
+    "image_banner_qqJ9fU",
+    "loox_gallery_card_section_Ckf8mF",
+    "custom_liquid_d3GcFK",
+    "ss_scrolling_announcement_bar_bny88d",
+    "1751039762a461d2c0",
+    "loox_gallery_card_section_q8ggtg"
+  ]
+}

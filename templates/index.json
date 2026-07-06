@@ -1,0 +1,646 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "176170140579c5e3ca": {
+      "type": "apps",
+      "blocks": {
+        "essential_countdown_timer_app_block_tfHKrp": {
+          "type": "shopify://apps/essential-countdown-timer/blocks/app-block/722378e8-5a70-4eae-aa89-9e44e8e9f6de",
+          "disabled": true,
+          "settings": {
+            "id": "clzaigncw18755219vudzv4t0dx"
+          }
+        }
+      },
+      "block_order": [
+        "essential_countdown_timer_app_block_tfHKrp"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "image_banner_9zM9qN": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_jBqg36": {
+          "type": "heading",
+          "settings": {
+            "heading": "RALPH COLLECTION",
+            "heading_size": "h2"
+          }
+        },
+        "text_Edb6kC": {
+          "type": "text",
+          "settings": {
+            "text": "Our best sellers now restocked",
+            "text_style": "subtitle"
+          }
+        },
+        "buttons_EPxCeE": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "SHOP NOW",
+            "button_link_1": "shopify://collections/ralph-lauren-collection-1",
+            "button_style_secondary_1": true,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": true
+          }
+        }
+      },
+      "block_order": [
+        "heading_jBqg36",
+        "text_Edb6kC",
+        "buttons_EPxCeE"
+      ],
+      "custom_css": [
+        ".banner {border-radius: 12px; margin: 10px;}",
+        ".banner__heading {font-size: 20px !important; line-height: 1.2 !important;}",
+        ".banner__text {font-size: 12px !important;}",
+        "@media (max-width: 700px) {.banner__content {align-items: flex-end !important; justify-content: flex-start !important; padding: 0 0 20px 10px !important; } .banner__box {text-align: left !important; margin: 0 !important; padding: 0 !important; } .banner__buttons, .banner__box .banner__buttons {margin-top: 10px !important; }}",
+        "@media (min-width: 750px) {.banner {height: 150vh !important; }}"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/IMG_0229_2.jpg",
+        "image_overlay_opacity": 20,
+        "image_height": "adapt",
+        "image_behavior": "ambient",
+        "desktop_content_position": "bottom-left",
+        "desktop_content_alignment": "left",
+        "show_text_box": false,
+        "color_scheme": "scheme-2",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "left",
+        "show_text_below": false
+      }
+    },
+    "collection_list_deKYpY": {
+      "type": "collection-list",
+      "blocks": {
+        "featured_collection_xwjezj": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "heavy-knits"
+          }
+        },
+        "featured_collection_y43TLF": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "quarter-zips"
+          }
+        },
+        "featured_collection_ghRxCR": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "cardigans"
+          }
+        },
+        "featured_collection_HXMHP7": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "shirts"
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_xwjezj",
+        "featured_collection_y43TLF",
+        "featured_collection_ghRxCR",
+        "featured_collection_HXMHP7"
+      ],
+      "custom_css": [
+        "/* FORCE FULL WIDTH COLLECTION LIST */.section-collection-list .page-width {padding-left: 0 !important; padding-right: 0 !important;}"
+      ],
+      "name": "t:sections.collection-list.presets.name",
+      "settings": {
+        "title": "",
+        "heading_size": "h2",
+        "image_ratio": "portrait",
+        "columns_desktop": 2,
+        "color_scheme": "scheme-5",
+        "show_view_all": false,
+        "columns_mobile": "2",
+        "swipe_on_mobile": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "featured_collection_cnKNV6": {
+      "type": "featured-collection",
+      "disabled": true,
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "collection": "the-spring-collection",
+        "products_to_show": 8,
+        "title": "",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 4,
+        "enable_desktop_slider": false,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 0,
+        "padding_bottom": 24
+      }
+    },
+    "image_banner_eWLCxW": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_gf6tG8": {
+          "type": "heading",
+          "settings": {
+            "heading": "THE HIKING EDIT",
+            "heading_size": "h2"
+          }
+        },
+        "buttons_8dCEWj": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "SHOP HIKING FITS",
+            "button_link_1": "shopify://collections/hiking-edit",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_gf6tG8",
+        "buttons_8dCEWj"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".banner {border-radius: 12px; overflow: hidden; margin: 10px;}",
+        ".banner__heading {font-size: 15px !important; line-height: 1.2 !important;}",
+        ".banner__text {font-size: 10px !important;}",
+        "@media (max-width: 700px) {.banner__content {align-items: flex-end !important; justify-content: flex-start !important; padding: 0 0 20px 10px !important; } .banner__box {text-align: left !important; margin: 0 !important; padding: 0 !important; } .banner__buttons, .banner__box .banner__buttons {margin-top: 10px !important; }}"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/hiking_photos.jpg",
+        "image_overlay_opacity": 20,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "bottom-left",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "scheme-2",
+        "stack_images_on_mobile": false,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "rich_text_RC6zKP": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_RcjQgf": {
+          "type": "heading",
+          "settings": {
+            "heading": "Shop our categories",
+            "heading_size": "h2"
+          }
+        }
+      },
+      "block_order": [
+        "heading_RcjQgf"
+      ],
+      "custom_css": [
+        ".rich-text__heading {font-size: 16px !important; font-weight: 400 !important; letter-spacing: 1px !important; opacity: 0.8; margin: 0 !important;}"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "scheme-5",
+        "full_width": true,
+        "padding_top": 36,
+        "padding_bottom": 28
+      }
+    },
+    "collection_list_z4pDzH": {
+      "type": "collection-list",
+      "blocks": {
+        "featured_collection_PBhBH6": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "track-pants"
+          }
+        },
+        "featured_collection_nHqdpi": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "sweatshirts-jackets"
+          }
+        },
+        "featured_collection_ExQWGV": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "vintage-dior"
+          }
+        },
+        "featured_collection_kd3qD6": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "jackets"
+          }
+        },
+        "featured_collection_U7E3QL": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "shirts-1"
+          }
+        },
+        "featured_collection_pcWn6T": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "accessories"
+          }
+        },
+        "featured_collection_h4RpqF": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "vintage-activewear"
+          }
+        },
+        "featured_collection_UfpmBq": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "jeans"
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_PBhBH6",
+        "featured_collection_nHqdpi",
+        "featured_collection_ExQWGV",
+        "featured_collection_kd3qD6",
+        "featured_collection_U7E3QL",
+        "featured_collection_pcWn6T",
+        "featured_collection_h4RpqF",
+        "featured_collection_UfpmBq"
+      ],
+      "custom_css": [
+        "/* COLLECTION LIST - TRUE EDGE TO EDGE (RHODE STYLE) */.section-collection-list .page-width {padding-left: 0 !important; padding-right: 0 !important;}",
+        " /* KEEP CARDS BREATHABLE (spacing between tiles) */.section-collection-list .grid {gap: 0px !important;}",
+        " /* SLIGHT INNER OFFSET SO IT DOESN’T FEEL CRAMPED */@media (max-width: 749px) {.section-collection-list .grid {padding-left: 6px; padding-right: 6px; }}"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h2",
+        "image_ratio": "adapt",
+        "columns_desktop": 1,
+        "color_scheme": "scheme-1",
+        "show_view_all": false,
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 0,
+        "padding_bottom": 8
+      }
+    },
+    "collection_list_aXW87C": {
+      "type": "collection-list",
+      "custom_css": [],
+      "name": "t:sections.collection-list.presets.name",
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "color_scheme": "",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "image_banner_fwNAqg": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_R7HBTF": {
+          "type": "heading",
+          "settings": {
+            "heading": "SHOP REWORKED",
+            "heading_size": "h1"
+          }
+        },
+        "text_AWmA8p": {
+          "type": "text",
+          "settings": {
+            "text": "Sustainable. Stylish. Practical.",
+            "text_style": "body"
+          }
+        },
+        "buttons_CpqYY9": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Full Collection",
+            "button_link_1": "shopify://collections/reworked-carhartt-collection",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_R7HBTF",
+        "text_AWmA8p",
+        "buttons_CpqYY9"
+      ],
+      "custom_css": [
+        ".banner {border-radius: 12px; overflow: hidden; margin: 10px;}",
+        ".banner__heading {font-size: 20px !important; line-height: 1.2 !important;}",
+        ".banner__text {font-size: 12px !important;}",
+        "@media (max-width: 700px) {.banner__content {align-items: flex-end !important; justify-content: flex-start !important; padding: 0 0 20px 10px !important; } .banner__box {text-align: left !important; margin: 0 !important; padding: 0 !important; } .banner__buttons, .banner__box .banner__buttons {margin-top: 10px !important; }}"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/rewokrd_collection_website.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "bottom-left",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "scheme-2",
+        "stack_images_on_mobile": false,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "featured_collection_dwm3K4": {
+      "type": "featured-collection",
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "collection": "reworked-carhartt-collection",
+        "products_to_show": 8,
+        "title": "",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 4,
+        "enable_desktop_slider": true,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-1",
+        "image_ratio": "portrait",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "standard",
+        "columns_mobile": "2",
+        "swipe_on_mobile": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "rich_text_VLNWpB": {
+      "type": "rich-text",
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 0,
+        "padding_bottom": 32
+      }
+    },
+    "image_banner_966fT7": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_yapLUq": {
+          "type": "heading",
+          "settings": {
+            "heading": "SHOP REWORKED",
+            "heading_size": "h1"
+          }
+        },
+        "text_ChW8t7": {
+          "type": "text",
+          "settings": {
+            "text": "Sustainable. Stylish. Practical.",
+            "text_style": "body"
+          }
+        },
+        "buttons_GUK6kL": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Full Collection",
+            "button_link_1": "shopify://collections/reworked-carhartt-collection",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_yapLUq",
+        "text_ChW8t7",
+        "buttons_GUK6kL"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".banner {border-radius: 12px; overflow: hidden; margin: 10px;}",
+        ".banner__heading {font-size: 20px !important; line-height: 1.2 !important;}",
+        ".banner__text {font-size: 12px !important;}",
+        "@media (max-width: 700px) {.banner__content {align-items: flex-end !important; justify-content: flex-start !important; padding: 0 0 20px 10px !important; } .banner__box {text-align: left !important; margin: 0 !important; padding: 0 !important; } .banner__buttons, .banner__box .banner__buttons {margin-top: 10px !important; }}"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/rewokrd_collection_website.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "bottom-left",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "scheme-2",
+        "stack_images_on_mobile": false,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "image_banner_jkTneV": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_MFnaEK": {
+          "type": "heading",
+          "settings": {
+            "heading": "PREMIUM MYSTERY BOXES",
+            "heading_size": "h2"
+          }
+        },
+        "text_TfmQx8": {
+          "type": "text",
+          "settings": {
+            "text": "",
+            "text_style": "body"
+          }
+        },
+        "buttons_N4yD76": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Shop Boxes",
+            "button_link_1": "shopify://collections/mystery-boxes",
+            "button_style_secondary_1": true,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_MFnaEK",
+        "text_TfmQx8",
+        "buttons_N4yD76"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".banner {border-radius: 12px; overflow: hidden; margin: 10px;}",
+        ".banner__heading {font-size: 20px !important; line-height: 1.2 !important;}",
+        ".banner__text {font-size: 12px !important;}",
+        "@media (max-width: 700px) {.banner__content {align-items: flex-end !important; justify-content: flex-start !important; padding: 0 0 20px 10px !important; } .banner__box {text-align: left !important; margin: 0 !important; padding: 0 !important; } .banner__buttons, .banner__box .banner__buttons {margin-top: 10px !important; }}"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/IMG_5537_jpg.jpg",
+        "image_overlay_opacity": 10,
+        "image_height": "large",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "scheme-2",
+        "stack_images_on_mobile": false,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "rich_text_dXRLzT": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_DRXaEt": {
+          "type": "heading",
+          "settings": {
+            "heading": "Hear from our community",
+            "heading_size": "h2"
+          }
+        }
+      },
+      "block_order": [
+        "heading_DRXaEt"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".rich-text__heading {font-size: 17px !important; font-weight: 400 !important; letter-spacing: 1px !important; opacity: 0.8; margin: 0 !important;}"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "scheme-1",
+        "full_width": true,
+        "padding_top": 24,
+        "padding_bottom": 0
+      }
+    },
+    "1755422303be052471": {
+      "type": "apps",
+      "blocks": {
+        "loox_reviews_loox_card_carousel_section_TYGrGi": {
+          "type": "shopify://apps/loox-reviews/blocks/loox-card-carousel-section/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
+          "settings": {
+            "maxWidth": 1100,
+            "borderRadius": 8,
+            "itemsPerView": 4,
+            "mobileItemsPerView": 2,
+            "maxNumberOfCharacters": 100,
+            "imageRatio": "0.72",
+            "reviewerNameColor": "#000000",
+            "textColor": "#000000",
+            "itemBackgroundColor": "#f5f5f5",
+            "starsColor": "#121212",
+            "starsBackgroundColor": "#ffffff",
+            "arrows_backgroundColor": "#ffffff",
+            "arrows_iconColor": "#9a9a9a",
+            "shadow": "offset-dark",
+            "border_active": false,
+            "border_width": 1,
+            "border_color": "#000000",
+            "productIds": ""
+          }
+        }
+      },
+      "block_order": [
+        "loox_reviews_loox_card_carousel_section_TYGrGi"
+      ],
+      "disabled": true,
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "17510396608acc2ede": {
+      "type": "apps",
+      "blocks": {
+        "countdown_timer_essential_app_block_RidXcY": {
+          "type": "shopify://apps/essential-countdown-timer/blocks/app-block/722378e8-5a70-4eae-aa89-9e44e8e9f6de",
+          "settings": {
+            "id": "clzaigo2418760919vure2lxf75"
+          }
+        }
+      },
+      "block_order": [
+        "countdown_timer_essential_app_block_RidXcY"
+      ],
+      "disabled": true,
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "176170140579c5e3ca",
+    "image_banner_9zM9qN",
+    "collection_list_deKYpY",
+    "featured_collection_cnKNV6",
+    "image_banner_eWLCxW",
+    "rich_text_RC6zKP",
+    "collection_list_z4pDzH",
+    "collection_list_aXW87C",
+    "image_banner_fwNAqg",
+    "featured_collection_dwm3K4",
+    "rich_text_VLNWpB",
+    "image_banner_966fT7",
+    "image_banner_jkTneV",
+    "rich_text_dXRLzT",
+    "1755422303be052471",
+    "17510396608acc2ede"
+  ]
+}

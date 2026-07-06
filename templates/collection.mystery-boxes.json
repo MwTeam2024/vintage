@@ -1,0 +1,361 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "custom_liquid_HM964R": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<div class=\"klaviyo-form-XDn95x\"></div>",
+        "color_scheme": "background-1",
+        "padding_top": 12,
+        "padding_bottom": 12
+      }
+    },
+    "image_banner_FgjPTy": {
+      "type": "image-banner",
+      "custom_css": [
+        ".banner {margin: 5px !important;}"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/mystery_box_website.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "color_scheme": "background-1",
+        "stack_images_on_mobile": false,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "banner": {
+      "type": "main-collection-banner",
+      "custom_css": [
+        ".collection-hero__title {font-size: 145% !important; text-align: center !important; width: 100%; margin: 0 auto 9px !important; padding-top: 20px !important;}",
+        ".collection-hero__description,.collection__description,.collection-hero .rte,.mod-collection-desc {font-size: 85% !important; font-weight: 400 !important; text-align: center !important; max-width: 720px; margin: 5px auto 15px !important; padding-top: 0 !important;}"
+      ],
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": false,
+        "color_scheme": "background-1"
+      }
+    },
+    "17659510496e9a0b9f": {
+      "type": "apps",
+      "blocks": {
+        "essential_countdown_timer_app_block_7WBzqd": {
+          "type": "shopify://apps/essential-countdown-timer/blocks/app-block/722378e8-5a70-4eae-aa89-9e44e8e9f6de",
+          "settings": {
+            "id": "clzaigncw18755219vudzv4t0dx"
+          }
+        }
+      },
+      "block_order": [
+        "essential_countdown_timer_app_block_7WBzqd"
+      ],
+      "disabled": true,
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "7e41a78c-e9ed-4619-87db-5a18663b321e": {
+      "type": "newsletter",
+      "blocks": {
+        "template--15558923157690__7e41a78c-e9ed-4619-87db-5a18663b321e-heading-1": {
+          "type": "heading",
+          "settings": {
+            "heading": "Sorry we are currently  out of stock :(",
+            "heading_size": "h1"
+          }
+        },
+        "template--15558923157690__7e41a78c-e9ed-4619-87db-5a18663b321e-paragraph-1": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p><strong>Be the first to know when our next Carhartt sling restock goes live</strong>!</p>"
+          }
+        },
+        "template--15558923157690__7e41a78c-e9ed-4619-87db-5a18663b321e-email_form-1": {
+          "type": "email_form",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "template--15558923157690__7e41a78c-e9ed-4619-87db-5a18663b321e-heading-1",
+        "template--15558923157690__7e41a78c-e9ed-4619-87db-5a18663b321e-paragraph-1",
+        "template--15558923157690__7e41a78c-e9ed-4619-87db-5a18663b321e-email_form-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "color_scheme": "background-2",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 20
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "products_per_page": 24,
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "color_scheme": "",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "enable_filtering": true,
+        "filter_type": "horizontal",
+        "enable_sorting": true,
+        "padding_top": 0,
+        "padding_bottom": 36
+      }
+    },
+    "2c995dad-c80f-45a7-8294-7375ee772796": {
+      "type": "image-banner",
+      "blocks": {
+        "template--15558923157690__2c995dad-c80f-45a7-8294-7375ee772796-heading-1": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "template--15558923157690__2c995dad-c80f-45a7-8294-7375ee772796-heading-1"
+      ],
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/IMG_0416.jpg",
+        "image_2": "shopify://shop_images/IMG_3343_1839ebec-9788-496c-9591-3a1dc571f90b.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "small",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "background-1",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "instafeed_jcmgPP": {
+      "type": "instafeed",
+      "disabled": true,
+      "settings": {
+        "heading_size": 20,
+        "feed_width": 100,
+        "html_area": ""
+      }
+    },
+    "custom_liquid_d3GcFK": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "settings": {
+        "custom_liquid": "<style>\nvideo {\n    width: 110%;\n    height: auto;\n    display: block;\n    margin: 0 auto;\n}\n</style>\n\n<video muted autoplay playsinline loop>\n    <source src=\"https://cdn.shopify.com/videos/c/o/v/5e8b0ce7bf4541d180403959d12032be.mp4\" \n            type=\"video/mp4\">\n    <source src=\"https://cdn.shopify.com/videos/c/o/v/5e8b0ce7bf4541d180403959d12032be.mp4\" \n            type=\"video/mp4\">\n</video>",
+        "color_scheme": "background-1",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "ss_scrolling_announcement_bar_bny88d": {
+      "type": "ss-scrolling-announcement-bar",
+      "blocks": {
+        "text_dktDej": {
+          "type": "text",
+          "settings": {
+            "text": "Afterpay now available"
+          }
+        },
+        "text_BiK67y": {
+          "type": "text",
+          "settings": {
+            "text": "Worldwide shipping"
+          }
+        }
+      },
+      "block_order": [
+        "text_dktDej",
+        "text_BiK67y"
+      ],
+      "disabled": true,
+      "settings": {
+        "insert_css_class_target": ".header, .pageheader, .section-header, #announcement, .toolbar, .header__wrapper",
+        "text_size": 12,
+        "ss_font_family": "roboto_n4",
+        "link": "",
+        "animation_duration": 44,
+        "bg": "#ffffff",
+        "text_color": "#121212",
+        "hover_opacity": 85,
+        "padding_horizontal": 2,
+        "padding_vertical": 1.5
+      }
+    },
+    "image_banner_krnU4Y": {
+      "type": "image-banner",
+      "disabled": true,
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/BD_Mystery_Boxes_Price_list_FInal.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "color_scheme": "background-1",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true
+      }
+    },
+    "collapsible_content_HqJE3L": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_gxfgJH": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What types of items are included?",
+            "icon": "check_mark",
+            "row_content": "",
+            "page": ""
+          }
+        },
+        "collapsible_row_FNL3FV": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "What’s the value compared to the price?",
+            "icon": "check_mark",
+            "row_content": "",
+            "page": ""
+          }
+        },
+        "collapsible_row_BjTknd": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Can I return Mystery Boxes",
+            "icon": "check_mark",
+            "row_content": "",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_gxfgJH",
+        "collapsible_row_FNL3FV",
+        "collapsible_row_BjTknd"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "/* Reduce space under FAQ heading */.collapsible-content__heading,h2.collapsible-content__title {margin-bottom: 0rem !important; /* reduce bottom gap */ padding-bottom: 0 !important; /* remove extra padding */}",
+        ".rich-text__heading {font-size: 12px !important; font-weight: 400 !important; letter-spacing: 1px !important; opacity: 0.8; margin: 0 !important;}"
+      ],
+      "name": "t:sections.collapsible_content.presets.name",
+      "settings": {
+        "caption": "",
+        "heading": "Mystery Box FAQ",
+        "heading_size": "h2",
+        "heading_alignment": "left",
+        "layout": "none",
+        "container_color_scheme": "",
+        "color_scheme": "scheme-5",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "custom_liquid_DNLWAr": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<style>\nvideo {\n    width: 100%;\n    height:60%;\n    display: block;\n    margin: 0 auto;\n}\n</style>\n\n<video muted autoplay playsinline loop>\n    <source src=\"https://cdn.shopify.com/videos/c/o/v/86183d1dfcc947ba9df1bff71541db67.mp4\"\n            type=\"video/mp4\">\n    <source src=\"https://cdn.shopify.com/videos/c/o/v/86183d1dfcc947ba9df1bff71541db67.mp4\" \n            type=\"video/mp4\">\n</video>",
+        "color_scheme": "background-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "17766536446c974bb3": {
+      "type": "apps",
+      "blocks": {
+        "loox_reviews_loox_snippets_widget_xfkMeF": {
+          "type": "shopify://apps/loox-reviews/blocks/loox-snippets-widget/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
+          "settings": {
+            "reviews-type": "product-reviews",
+            "reviews-limit": 10,
+            "alignment": "left",
+            "max-width": "",
+            "color-scheme": "default",
+            "shadow": "",
+            "show-rating": true,
+            "show-image": true,
+            "hide-arrows-mobile": false,
+            "font-size": 14,
+            "show-border": false,
+            "border-radius": 24,
+            "background-color": "",
+            "text-color": "",
+            "name-color": "",
+            "rating-icon-color": "",
+            "border-color": "",
+            "shadow-color": "",
+            "product_selection": "180-mens-mystery-box"
+          }
+        }
+      },
+      "block_order": [
+        "loox_reviews_loox_snippets_widget_xfkMeF"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "rich_text_gPEqJh": {
+      "type": "rich-text",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "background-1",
+        "full_width": true,
+        "padding_top": 20,
+        "padding_bottom": 24
+      }
+    }
+  },
+  "order": [
+    "custom_liquid_HM964R",
+    "image_banner_FgjPTy",
+    "banner",
+    "17659510496e9a0b9f",
+    "7e41a78c-e9ed-4619-87db-5a18663b321e",
+    "product-grid",
+    "2c995dad-c80f-45a7-8294-7375ee772796",
+    "instafeed_jcmgPP",
+    "custom_liquid_d3GcFK",
+    "ss_scrolling_announcement_bar_bny88d",
+    "image_banner_krnU4Y",
+    "collapsible_content_HqJE3L",
+    "custom_liquid_DNLWAr",
+    "17766536446c974bb3",
+    "rich_text_gPEqJh"
+  ]
+}

@@ -1,0 +1,66 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "1655788395570d7e16": {
+      "type": "image-with-text",
+      "blocks": {
+        "1655788395d374df71-0": {
+          "type": "heading",
+          "settings": {
+            "heading": "Long story short",
+            "heading_size": "h2"
+          }
+        },
+        "1655788395d374df71-1": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Hey, Ell & Rob here, proud owners of Mod. Vintage. We are an online store specialising in selling vintage and preloved clothing based in our home in Western Australia.</p><p>Our story began 4 years ago, selling our personal belongings online. We quickly realised there was a huge community of people we connected with through our personal sense of style. A year later, we officially opened Mod. Vintage and ever since have been building a community of more than 80,000 people worldwide. We take inspiration from trending fashion and celebrate how it unifies people globally regardless of our unique differences and location.</p><p>Our aim is to provide a more sustainable approach to trending fashion. We believe that fashion trends can be celebrated in a more sustainable way minimising waste and harm to our environment. We release curated collections of vintage and preloved clothing every month and have recently launched our Mod. Reworked range. Each piece has been thoughtfully curated by us with the help of our team of collectors all over the world. </p><p>We believe in the power of fashion, sustainability and connection.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "1655788395d374df71-0",
+        "1655788395d374df71-1"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/IMG_6746_4a9e6685-de5b-4bf7-8446-f21ff72c1b33.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "content_layout": "no-overlap",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "mobile_content_alignment": "left",
+        "color_scheme": "background-1",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "main": {
+      "type": "main-blog",
+      "disabled": true,
+      "settings": {
+        "layout": "collage",
+        "show_image": true,
+        "image_height": "medium",
+        "show_date": false,
+        "show_author": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "1655788395570d7e16",
+    "main"
+  ]
+}

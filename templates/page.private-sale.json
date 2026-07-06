@@ -1,0 +1,530 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 16,
+        "padding_bottom": 0
+      }
+    },
+    "image_banner_MXmdmQ": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_eYJrXJ": {
+          "type": "heading",
+          "settings": {
+            "heading": "NEW ARRIVALS",
+            "heading_size": "h1"
+          }
+        },
+        "text_ChTznP": {
+          "type": "text",
+          "settings": {
+            "text": "Over 1000+ Clasics restocked",
+            "text_style": "subtitle"
+          }
+        },
+        "buttons_7jUGVn": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "SHOP NOW",
+            "button_link_1": "shopify://collections/the-spring-collection",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_eYJrXJ",
+        "text_ChTznP",
+        "buttons_7jUGVn"
+      ],
+      "custom_css": [
+        ".banner {border-radius: 12px; margin: 10px;}",
+        ".banner__heading {font-size: 20px !important; line-height: 1.2 !important;}",
+        ".banner__text {font-size: 12px !important;}",
+        "@media (max-width: 700px) {.banner__content {align-items: flex-end !important; justify-content: flex-start !important; padding: 0 0 20px 10px !important; } .banner__box {text-align: left !important; margin: 0 !important; padding: 0 !important; } .banner__buttons, .banner__box .banner__buttons {margin-top: 10px !important; }}",
+        "@media (min-width: 750px) {.banner {height: 80vh !important; }}"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/IMG_3246_7b9a507f-3803-469e-9250-3064516f9e2d.jpg",
+        "image_overlay_opacity": 20,
+        "image_height": "large",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "scheme-2",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "17827100486ca6b41c": {
+      "type": "apps",
+      "blocks": {
+        "essential_countdown_timer_app_block_wG4h9c": {
+          "type": "shopify://apps/essential-countdown-timer/blocks/app-block/722378e8-5a70-4eae-aa89-9e44e8e9f6de",
+          "settings": {
+            "id": "cmpe2ntc3004a4aikp3no31pm"
+          }
+        },
+        "essential_countdown_timer_app_block_GkCrYH": {
+          "type": "shopify://apps/essential-countdown-timer/blocks/app-block/722378e8-5a70-4eae-aa89-9e44e8e9f6de",
+          "settings": {
+            "id": "cmqua4iyx000yampwpwrf4f5x"
+          }
+        }
+      },
+      "block_order": [
+        "essential_countdown_timer_app_block_wG4h9c",
+        "essential_countdown_timer_app_block_GkCrYH"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "rich_text_AARkff": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_f8DGMd": {
+          "type": "heading",
+          "settings": {
+            "heading": "Our Top picks",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_f8DGMd"
+      ],
+      "custom_css": [
+        ".rich-text__heading {font-size: 16px !important; font-weight: 400 !important; letter-spacing: 1px !important; opacity: 0.8; margin: 0 !important;}"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "scheme-1",
+        "full_width": true,
+        "padding_top": 32,
+        "padding_bottom": 20
+      }
+    },
+    "featured_collection_3FPnMF": {
+      "type": "featured-collection",
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "collection": "the-spring-collection",
+        "products_to_show": 4,
+        "title": "",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 4,
+        "enable_desktop_slider": true,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 8,
+        "padding_bottom": 20
+      }
+    },
+    "image_banner_jXYymG": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_EQ3YgK": {
+          "type": "heading",
+          "settings": {
+            "heading": "$1 MYSTERY BOXES",
+            "heading_size": "h1"
+          }
+        },
+        "text_7NBmWr": {
+          "type": "text",
+          "settings": {
+            "text": "ON ALL ORDERS OVER $250 TODAY",
+            "text_style": "body"
+          }
+        },
+        "buttons_VTyktY": {
+          "type": "buttons",
+          "disabled": true,
+          "settings": {
+            "button_label_1": "Shop Designer",
+            "button_link_1": "shopify://collections/vintage-dior",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_EQ3YgK",
+        "text_7NBmWr",
+        "buttons_VTyktY"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "@media (min-width: 750px) {.banner {height: 0vh !important; }}",
+        "@media (max-width: 750px) {.banner {height: 30vh !important; }}",
+        ".banner__heading {margin: 0 !important; line-height: 5 !important;}",
+        ".banner__text {margin: 0 !important; line-height: 1.15 !important;}",
+        ".banner__box > * + * {margin-top: 0px !important;}",
+        ".banner__heading {font-size: 15px !important; line-height: 1.1 !important;}",
+        ".banner__text {font-size: 11px !important; line-height: 1.9 !important;}",
+        ".banner {margin: 5px !important;}",
+        ".banner__box {transform: translateY(-30px);}"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/IMG_4690_d4370288-418e-4bcf-afc1-d0fdac23a658.jpg",
+        "image_overlay_opacity": 30,
+        "image_height": "medium",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "scheme-2",
+        "stack_images_on_mobile": false,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "rich_text_TgBHdf": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_i3cafk": {
+          "type": "heading",
+          "settings": {
+            "heading": "Shop by category",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_i3cafk"
+      ],
+      "custom_css": [
+        ".rich-text__heading {font-size: 16px !important; font-weight: 400 !important; letter-spacing: 1px !important; opacity: 0.8; margin: 0 !important;}"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "left",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 44,
+        "padding_bottom": 8
+      }
+    },
+    "collection_list_mpQWhK": {
+      "type": "collection-list",
+      "blocks": {
+        "featured_collection_iCQHda": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "ralph-lauren-collection-1"
+          }
+        },
+        "featured_collection_f4QaG9": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "track-pants"
+          }
+        },
+        "featured_collection_kE84fj": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "accessories"
+          }
+        },
+        "featured_collection_NrtcPi": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "shirts-1"
+          }
+        },
+        "featured_collection_eXDnp3": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "jackets"
+          }
+        },
+        "featured_collection_X9tnrk": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "sweatshirts-jackets"
+          }
+        },
+        "featured_collection_ik9KAh": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "vintage-dior"
+          }
+        },
+        "featured_collection_yBijQB": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "vintage-activewear"
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_iCQHda",
+        "featured_collection_f4QaG9",
+        "featured_collection_kE84fj",
+        "featured_collection_NrtcPi",
+        "featured_collection_eXDnp3",
+        "featured_collection_X9tnrk",
+        "featured_collection_ik9KAh",
+        "featured_collection_yBijQB"
+      ],
+      "name": "t:sections.collection-list.presets.name",
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_ratio": "adapt",
+        "columns_desktop": 4,
+        "color_scheme": "",
+        "show_view_all": false,
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_banner_zU874p": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_qQKB3y": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "Image banner",
+            "heading_size": "h1"
+          }
+        },
+        "text_F97icX": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "Give customers details about the banner image(s) or content on the template.",
+            "text_style": "body"
+          }
+        },
+        "buttons_kKWWrm": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "SHOP REWORKED",
+            "button_link_1": "shopify://collections/reworked-carhartt-collection",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_qQKB3y",
+        "text_F97icX",
+        "buttons_kKWWrm"
+      ],
+      "custom_css": [
+        ".banner {border-radius: 12px; margin: 10px;}",
+        ".banner__heading {font-size: 20px !important; line-height: 1.2 !important;}",
+        ".banner__text {font-size: 12px !important;}",
+        "@media (max-width: 700px) {.banner__content {align-items: flex-end !important; justify-content: flex-start !important; padding: 0 0 20px 10px !important; } .banner__box {text-align: left !important; margin: 0 !important; padding: 0 !important; } .banner__buttons, .banner__box .banner__buttons {margin-top: 10px !important; }}",
+        "@media (min-width: 750px) {.banner {height: 150vh !important; }}"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/reworked_carhartt.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "bottom-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "scheme-2",
+        "stack_images_on_mobile": false,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "featured_collection_F8rB4R": {
+      "type": "featured-collection",
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "collection": "reworked-carhartt-collection",
+        "products_to_show": 4,
+        "title": "",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 4,
+        "enable_desktop_slider": false,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": true,
+        "padding_top": 0,
+        "padding_bottom": 20
+      }
+    },
+    "image_banner_JEWAxq": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_rebDtU": {
+          "type": "heading",
+          "settings": {
+            "heading": "RALPH COLLECTION",
+            "heading_size": "h1"
+          }
+        },
+        "text_7iWywy": {
+          "type": "text",
+          "settings": {
+            "text": "Our best selling collection",
+            "text_style": "body"
+          }
+        },
+        "buttons_4RfPxx": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "SHOP NOW",
+            "button_link_1": "shopify://collections/ralph-lauren-collection-1",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_rebDtU",
+        "text_7iWywy",
+        "buttons_4RfPxx"
+      ],
+      "custom_css": [
+        ".banner {border-radius: 12px; margin: 10px;}",
+        ".banner__heading {font-size: 20px !important; line-height: 1.2 !important;}",
+        ".banner__text {font-size: 12px !important;}",
+        "@media (max-width: 700px) {.banner__content {align-items: flex-end !important; justify-content: flex-start !important; padding: 0 0 20px 10px !important; } .banner__box {text-align: left !important; margin: 0 !important; padding: 0 !important; } .banner__buttons, .banner__box .banner__buttons {margin-top: 10px !important; }}",
+        "@media (min-width: 750px) {.banner {height: 80vh !important; }}"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/ralph_webiste_header_beach_1b047b58-f7bc-4a24-a59a-906021a9e4c2.jpg",
+        "image_overlay_opacity": 20,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "scheme-2",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "collection_list_Fa4gg6": {
+      "type": "collection-list",
+      "blocks": {
+        "featured_collection_gMcgDP": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "heavy-knits"
+          }
+        },
+        "featured_collection_77yqb9": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "quarter-zips"
+          }
+        },
+        "featured_collection_dNaYPz": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "cardigans"
+          }
+        },
+        "featured_collection_PCcy8V": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "shirts"
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_gMcgDP",
+        "featured_collection_77yqb9",
+        "featured_collection_dNaYPz",
+        "featured_collection_PCcy8V"
+      ],
+      "custom_css": [
+        "/* FORCE FULL WIDTH COLLECTION LIST */.section-collection-list .page-width {padding-left: 0 !important; padding-right: 0 !important;}"
+      ],
+      "name": "t:sections.collection-list.presets.name",
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_ratio": "adapt",
+        "columns_desktop": 5,
+        "color_scheme": "",
+        "show_view_all": false,
+        "columns_mobile": "2",
+        "swipe_on_mobile": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_banner_MXmdmQ",
+    "17827100486ca6b41c",
+    "rich_text_AARkff",
+    "featured_collection_3FPnMF",
+    "image_banner_jXYymG",
+    "rich_text_TgBHdf",
+    "collection_list_mpQWhK",
+    "image_banner_zU874p",
+    "featured_collection_F8rB4R",
+    "image_banner_JEWAxq",
+    "collection_list_Fa4gg6"
+  ]
+}

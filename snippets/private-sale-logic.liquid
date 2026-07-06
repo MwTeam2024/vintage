@@ -1,0 +1,19 @@
+{%- comment -%}
+  Renders the discounted private sale price.
+  Accepts:
+  - price: {Number} The original price to discount (required)
+  - show_currency: {Boolean} Whether to include currency code (optional)
+
+  Usage:
+  {% render 'private-sale-logic', price: price, show_currency: settings.currency_code_enabled %}
+{%- endcomment -%}
+{%- if settings.enable_private_sale -%}
+  {%- assign discount_rate = settings.private_sale_discount | default: 0 | divided_by: 100.0 -%}
+  {%- assign discount_multiplier = 1.0 | minus: discount_rate -%}
+  {%- assign vip_price = price | times: discount_multiplier | round -%}
+  {%- if show_currency -%}
+    {{- vip_price | money_with_currency -}}
+  {%- else -%}
+    {{- vip_price | money -}}
+  {%- endif -%}
+{%- endif -%}

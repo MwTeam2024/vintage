@@ -1,0 +1,329 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "rich_text_AAKWiQ": {
+      "type": "rich-text",
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 12,
+        "padding_bottom": 0
+      }
+    },
+    "image_banner_r997Un": {
+      "type": "image-banner",
+      "custom_css": [
+        "@media (min-width: 750px) {.banner {height: 200vh !important; }}",
+        "@media (max-width: 750px) {.banner {height: 60vh !important; }}",
+        ".banner__heading {margin: 0 !important; line-height: 5 !important;}",
+        ".banner__text {margin: 0 !important; line-height: 1.15 !important;}",
+        ".banner__box > * + * {margin-top: 4px !important;}",
+        ".banner__box {gap: 0 !important;}",
+        ".banner__heading {font-size: 12px !important; line-height: 1.1 !important;}",
+        ".banner__text {font-size: 14px !important; line-height: 1.3 !important;}",
+        ".banner {margin: 5px !important;}"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/final_sale_header.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "adapt",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "color_scheme": "background-1",
+        "stack_images_on_mobile": false,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "1782405535360bef1e": {
+      "type": "apps",
+      "blocks": {
+        "essential_countdown_timer_app_block_KmMNgX": {
+          "type": "shopify://apps/essential-countdown-timer/blocks/app-block/722378e8-5a70-4eae-aa89-9e44e8e9f6de",
+          "settings": {
+            "id": "cmqua4iyx000yampwpwrf4f5x"
+          }
+        },
+        "essential_countdown_timer_app_block_qXWVFP": {
+          "type": "shopify://apps/essential-countdown-timer/blocks/app-block/722378e8-5a70-4eae-aa89-9e44e8e9f6de",
+          "settings": {
+            "id": "cmpe2ntc3004a4aikp3no31pm"
+          }
+        }
+      },
+      "block_order": [
+        "essential_countdown_timer_app_block_KmMNgX",
+        "essential_countdown_timer_app_block_qXWVFP"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "image_banner_rT8pym": {
+      "type": "image-banner",
+      "custom_css": [
+        "@media (min-width: 750px) {.banner {height: 100vh !important; }}",
+        "@media (max-width: 750px) {.banner {height: 40vh !important; }}",
+        ".banner__heading {margin: 0 !important; line-height: 5 !important;}",
+        ".banner__text {margin: 0 !important; line-height: 1.15 !important;}",
+        ".banner__box > * + * {margin-top: 4px !important;}",
+        ".banner__box {gap: 0 !important;}",
+        ".banner__heading {font-size: 12px !important; line-height: 1.1 !important;}",
+        ".banner__text {font-size: 14px !important; line-height: 1.3 !important;}",
+        ".banner {margin: 5px !important;}"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/HELP2.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "small",
+        "image_behavior": "ambient",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "background-1",
+        "stack_images_on_mobile": false,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "rich_text_g8etY4": {
+      "type": "rich-text",
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 12,
+        "padding_bottom": 0
+      }
+    },
+    "custom_liquid_H97GbH": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<div class=\"klaviyo-form-V9J8J8\"></div>",
+        "color_scheme": "background-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "image_banner_RtWLXg": {
+      "type": "image-banner",
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/scarf_free.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "background-1",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "rich_text_4MHF6x": {
+      "type": "rich-text",
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 12,
+        "padding_bottom": 0
+      }
+    },
+    "custom_liquid_jtjGNk": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<style>\nvideo {\n    width: 100%;\n    height:60%;\n    display: block;\n    margin: 0 auto;\n}\n</style>\n\n<video muted autoplay playsinline loop>\n    <source src=\"https://cdn.shopify.com/videos/c/o/v/34eeab049b1b4846989971445b8c191f.mp4\"\n            type=\"video/mp4\">\n    <source src=\"https://cdn.shopify.com/videos/c/o/v/86183d1dfcc947ba9df1bff71541db67.mp4\" \n            type=\"video/mp4\">\n</video>",
+        "color_scheme": "background-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "custom_liquid_9idEDW": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<style>\nvideo {\n    width: 100%;\n    height:60%;\n    display: block;\n    margin: 0 auto;\n}\n</style>\n\n<video muted autoplay playsinline loop>\n    <source src=\"https://cdn.shopify.com/videos/c/o/v/30b189092bfe44209f522565f9be831e.mp4\"\n            type=\"video/mp4\">\n    <source src=\"https://cdn.shopify.com/videos/c/o/v/86183d1dfcc947ba9df1bff71541db67.mp4\" \n            type=\"video/mp4\">\n</video>",
+        "color_scheme": "background-1",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "custom_liquid_3Fxi9G": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<div class=\"countdown-timer-block\" countdown-timer-id=\"cmpe2ntc3004a4aikp3no31pm\"></div>",
+        "color_scheme": "background-1",
+        "padding_top": 4,
+        "padding_bottom": 8
+      }
+    },
+    "image_banner_BTm6Cz": {
+      "type": "image-banner",
+      "disabled": true,
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/IMG_1280_be32d751-76b6-4a3e-94a1-ef71ad610aae.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "color_scheme": "background-1",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true
+      }
+    },
+    "image_banner_U7y9nz": {
+      "type": "image-banner",
+      "disabled": true,
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/hqSHuhsd.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": true,
+        "color_scheme": "background-1",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": true
+      }
+    },
+    "featured_collection_pkKTfY": {
+      "type": "featured-collection",
+      "disabled": true,
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "collection": "reworked-carhartt-collection",
+        "products_to_show": 2,
+        "title": "Shop our Reworked Range",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "columns_desktop": 4,
+        "enable_desktop_slider": true,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "color_scheme": "background-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": true,
+        "padding_top": 60,
+        "padding_bottom": 36
+      }
+    },
+    "17652950901b5b10d9": {
+      "type": "apps",
+      "blocks": {
+        "instafeed_app_block_3rdCBW": {
+          "type": "shopify://apps/instafeed/blocks/app-block/c447db20-095d-4a10-9725-b5977662c9d5",
+          "disabled": true,
+          "settings": {
+            "title": "",
+            "title_color": "",
+            "title_size_v2": 0,
+            "alignment": "center",
+            "instafeed_margin_top": 0,
+            "instafeed_margin_bottom": 0,
+            "instafeed_margin_sides": 0,
+            "show_instagram_link": false,
+            "link_alignment": "left",
+            "link_color": "#000000",
+            "background_color": "",
+            "feed_id": "",
+            "html_area": ""
+          }
+        }
+      },
+      "block_order": [
+        "instafeed_app_block_3rdCBW"
+      ],
+      "settings": {
+        "include_margins": false
+      }
+    },
+    "1771219148e5ab4268": {
+      "type": "apps",
+      "blocks": {
+        "essential_countdown_timer_app_block_c7Qary": {
+          "type": "shopify://apps/essential-countdown-timer/blocks/app-block/722378e8-5a70-4eae-aa89-9e44e8e9f6de",
+          "settings": {
+            "id": "clzaigo2418760919vure2lxf75"
+          }
+        }
+      },
+      "block_order": [
+        "essential_countdown_timer_app_block_c7Qary"
+      ],
+      "custom_css": [],
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_AAKWiQ",
+    "image_banner_r997Un",
+    "1782405535360bef1e",
+    "image_banner_rT8pym",
+    "rich_text_g8etY4",
+    "custom_liquid_H97GbH",
+    "image_banner_RtWLXg",
+    "rich_text_4MHF6x",
+    "custom_liquid_jtjGNk",
+    "custom_liquid_9idEDW",
+    "custom_liquid_3Fxi9G",
+    "image_banner_BTm6Cz",
+    "image_banner_U7y9nz",
+    "featured_collection_pkKTfY",
+    "17652950901b5b10d9",
+    "1771219148e5ab4268"
+  ]
+}

@@ -1,0 +1,249 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-banner",
+      "disabled": true,
+      "custom_css": [
+        ".collection-hero__title {font-size: 130% !important; text-align: center !important; width: 100%; margin: 0 auto 9px !important; padding-top: 5px !important;}",
+        ".collection-hero__description,.collection__description,.collection-hero .rte,.mod-collection-desc {font-size: 85% !important; font-weight: 400 !important; text-align: center !important; max-width: 720px; margin: 5px auto 15px !important; padding-top: 0 !important;}"
+      ],
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": false,
+        "color_scheme": "background-1"
+      }
+    },
+    "image_banner_tKjDaR": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_eCpeDj": {
+          "type": "heading",
+          "settings": {
+            "heading": "VINTAGE DESIGNER",
+            "heading_size": "h2"
+          }
+        },
+        "text_eLNexa": {
+          "type": "text",
+          "settings": {
+            "text": "",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_eCpeDj",
+        "text_eLNexa"
+      ],
+      "custom_css": [
+        "@media (min-width: 750px) {.banner {height: 5vh !important; }}",
+        "@media (max-width: 750px) {.banner {height: 30vh !important; }}",
+        ".banner__heading {margin: 0 !important; line-height: 1 !important;}",
+        ".banner__text {margin: 0 !important; line-height: 1.15 !important;}",
+        ".banner__box > * + * {margin-top: 4px !important;}",
+        ".banner__box {gap: 0 !important;}",
+        ".banner {margin: 0 5px !important;}"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/IMG_8025_2.jpg",
+        "image_overlay_opacity": 20,
+        "image_height": "medium",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "scheme-2",
+        "stack_images_on_mobile": true,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "custom_liquid_3iME4U": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<div class=\"pill-nav\">\n  <a href=\"/collections/vintage-dior\" class=\"pill {% if collection.handle == 'vintage-dior' %}active{% endif %}\">All Designer</a>\n\n  <a href=\"/collections/burberry-trench-coats\" class=\"pill {% if collection.handle == 'burberry-trench-coats' %}active{% endif %}\">Jackets</a>\n\n  <a href=\"/collections/scarves\" class=\"pill {% if collection.handle == 'scarves' %}active{% endif %}\">Scarves</a>\n</div>\n\n<style>\n.pill-nav{\n  display:flex;\n  gap:8px;\n  overflow-x:auto;\n  padding:10px 12px;\n}\n.pill{\n  white-space:nowrap;\n  padding:6px 14px;\n  border:1px solid #ddd;\n  border-radius:999px;\n  text-decoration:none;\n  color:#000;\n  font-size:12px;\n  letter-spacing:0.5px;\n  opacity:0.6;\n  transition:all .2s ease;\n}\n.pill.active{\n  opacity:1;\n  border-color:#000;\n}\n</style>",
+        "color_scheme": "scheme-1",
+        "padding_top": 12,
+        "padding_bottom": 0
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "products_per_page": 36,
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "color_scheme": "scheme-3",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "standard",
+        "enable_filtering": true,
+        "filter_type": "horizontal",
+        "enable_sorting": true,
+        "padding_top": 0,
+        "padding_bottom": 36
+      }
+    },
+    "1751039762a461d2c0": {
+      "type": "apps",
+      "blocks": {
+        "countdown_timer_essential_app_block_yn8i9x": {
+          "type": "shopify://apps/essential-countdown-timer/blocks/app-block/722378e8-5a70-4eae-aa89-9e44e8e9f6de",
+          "disabled": true,
+          "settings": {
+            "id": "clzaigo2418760919vure2lxf75"
+          }
+        }
+      },
+      "block_order": [
+        "countdown_timer_essential_app_block_yn8i9x"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "rich_text_QBAtNq": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_8fYdFz": {
+          "type": "heading",
+          "settings": {
+            "heading": "Ralph by category",
+            "heading_size": "h1"
+          }
+        },
+        "text_UxttT3": {
+          "type": "text",
+          "settings": {
+            "text": ""
+          }
+        }
+      },
+      "block_order": [
+        "heading_8fYdFz",
+        "text_UxttT3"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".rich-text__heading {font-size: 16px !important; font-weight: 400 !important; letter-spacing: 1px !important; opacity: 0.8; margin: 0 !important;}",
+        ".rich-text__wrapper {max-width: 100% !important; margin: 0 !important; text-align: left !important;}"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 20,
+        "padding_bottom": 0
+      }
+    },
+    "collection_list_PEdUBU": {
+      "type": "collection-list",
+      "blocks": {
+        "featured_collection_HRtWMr": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "shirts"
+          }
+        },
+        "featured_collection_cqe9qF": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "quarter-zips"
+          }
+        },
+        "featured_collection_XPnma9": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "cardigans"
+          }
+        },
+        "featured_collection_ETVamX": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "heavy-knits"
+          }
+        },
+        "featured_collection_jkPiN3": {
+          "type": "featured_collection",
+          "disabled": true,
+          "settings": {
+            "collection": "shirts-1"
+          }
+        },
+        "featured_collection_ha3xpM": {
+          "type": "featured_collection",
+          "disabled": true,
+          "settings": {
+            "collection": "hats"
+          }
+        },
+        "featured_collection_cTw69M": {
+          "type": "featured_collection",
+          "disabled": true,
+          "settings": {
+            "collection": "vintage-dior"
+          }
+        },
+        "featured_collection_rVRHrP": {
+          "type": "featured_collection",
+          "disabled": true,
+          "settings": {
+            "collection": ""
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_HRtWMr",
+        "featured_collection_cqe9qF",
+        "featured_collection_XPnma9",
+        "featured_collection_ETVamX",
+        "featured_collection_jkPiN3",
+        "featured_collection_ha3xpM",
+        "featured_collection_cTw69M",
+        "featured_collection_rVRHrP"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "/* FORCE FULL WIDTH COLLECTION LIST */.section-collection-list .page-width {padding-left: 0 !important; padding-right: 0 !important;}"
+      ],
+      "name": "t:sections.collection-list.presets.name",
+      "settings": {
+        "title": "",
+        "heading_size": "h2",
+        "image_ratio": "adapt",
+        "columns_desktop": 5,
+        "color_scheme": "background-1",
+        "show_view_all": false,
+        "columns_mobile": "2",
+        "swipe_on_mobile": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "image_banner_tKjDaR",
+    "custom_liquid_3iME4U",
+    "product-grid",
+    "1751039762a461d2c0",
+    "rich_text_QBAtNq",
+    "collection_list_PEdUBU"
+  ]
+}

@@ -1,0 +1,238 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "image_banner_rAcCEt": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_jj4eXL": {
+          "type": "heading",
+          "settings": {
+            "heading": "NEW ARRIVALS",
+            "heading_size": "h2"
+          }
+        },
+        "text_nUyN3E": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "30% OFF SITEWIDE",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_jj4eXL",
+        "text_nUyN3E"
+      ],
+      "custom_css": [
+        "@media (min-width: 750px) {.banner {height: 0vh !important; }}",
+        "@media (max-width: 750px) {.banner {height: 30vh !important; }}",
+        ".banner__heading {margin: 0 !important; line-height: 5 !important;}",
+        ".banner__text {margin: 0 !important; line-height: 1.15 !important;}",
+        ".banner__box > * + * {margin-top: 4px !important;}",
+        ".banner__box {gap: 0 !important;}",
+        ".banner__heading {font-size: 12px !important; line-height: 1.1 !important;}",
+        ".banner__text {font-size: 11px !important; line-height: 1.3 !important;}",
+        ".banner {margin: 5px !important;}"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/IMG_3953_c1575191-9443-48a3-a7ba-136955705c2d.jpg",
+        "image_overlay_opacity": 30,
+        "image_height": "small",
+        "image_behavior": "none",
+        "desktop_content_position": "middle-center",
+        "desktop_content_alignment": "center",
+        "show_text_box": false,
+        "color_scheme": "scheme-2",
+        "stack_images_on_mobile": false,
+        "mobile_content_alignment": "center",
+        "show_text_below": false
+      }
+    },
+    "17827117711132a736": {
+      "type": "apps",
+      "blocks": {
+        "essential_countdown_timer_app_block_UCN3Em": {
+          "type": "shopify://apps/essential-countdown-timer/blocks/app-block/722378e8-5a70-4eae-aa89-9e44e8e9f6de",
+          "settings": {
+            "id": "cmpe2ntc3004a4aikp3no31pm"
+          }
+        },
+        "essential_countdown_timer_app_block_dq3jy4": {
+          "type": "shopify://apps/essential-countdown-timer/blocks/app-block/722378e8-5a70-4eae-aa89-9e44e8e9f6de",
+          "settings": {
+            "id": "cmqua4iyx000yampwpwrf4f5x"
+          }
+        }
+      },
+      "block_order": [
+        "essential_countdown_timer_app_block_UCN3Em",
+        "essential_countdown_timer_app_block_dq3jy4"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "banner": {
+      "type": "main-collection-banner",
+      "disabled": true,
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": false,
+        "color_scheme": "background-1"
+      }
+    },
+    "custom_liquid_YjRgBe": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<div class=\"collection-pills\" style=\"padding-left:12px;\">\n  <a href=\"/collections/sweatshirts-jackets\"\n     class=\"pill {% if collection.handle == 'sweatshirts-jackets' %}active{% endif %}\">\n     Sweatshirts\n  </a>\n\n  <a href=\"/collections/jackets\"\n     class=\"pill {% if collection.handle == 'jackets' %}active{% endif %}\">\n     Jackets\n  </a>\n\n  <a href=\"/collections/bottoms\"\n     class=\"pill {% if collection.handle == 'bottoms' %}active{% endif %}\">\n     Bottoms\n  </a>\n\n  <a href=\"/collections/reworked-carhartt-collection\"\n     class=\"pill {% if collection.handle == 'reworked-carhartt-collection' %}active{% endif %}\">\n     Reworked\n  </a>\n\n  <a href=\"/collections/shirts-1\"\n     class=\"pill {% if collection.handle == 'shirts-1' %}active{% endif %}\">\n     Shirts\n  </a>\n\n  <a href=\"/collections/ralph-lauren-collection-1\"\n     class=\"pill {% if collection.handle == 'ralph-lauren-collection-1' %}active{% endif %}\">\n     Ralph Lauren\n  </a>\n\n  <a href=\"/collections/track-pants\"\n     class=\"pill {% if collection.handle == 'track-pants' %}active{% endif %}\">\n     Track Pants\n  </a>\n\n  <a href=\"/collections/vintage-dior\"\n     class=\"pill {% if collection.handle == 'vintage-dior' %}active{% endif %}\">\n     Designer\n  </a>\n\n  <a href=\"/collections/hats\"\n     class=\"pill {% if collection.handle == 'hats' %}active{% endif %}\">\n     Headwear\n  </a>\n</div>",
+        "color_scheme": "scheme-5",
+        "padding_top": 12,
+        "padding_bottom": 0
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "products_per_page": 36,
+        "columns_desktop": 4,
+        "columns_mobile": "2",
+        "color_scheme": "",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "enable_filtering": true,
+        "filter_type": "horizontal",
+        "enable_sorting": true,
+        "padding_top": 0,
+        "padding_bottom": 36
+      }
+    },
+    "custom_liquid_d3GcFK": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "settings": {
+        "custom_liquid": "<style>\nvideo {\n    width: 110%;\n    height: auto;\n    display: block;\n    margin: 0 auto;\n}\n</style>\n\n<video muted autoplay playsinline loop>\n    <source src=\"https://cdn.shopify.com/videos/c/o/v/5e8b0ce7bf4541d180403959d12032be.mp4\" \n            type=\"video/mp4\">\n    <source src=\"https://cdn.shopify.com/videos/c/o/v/5e8b0ce7bf4541d180403959d12032be.mp4\" \n            type=\"video/mp4\">\n</video>",
+        "color_scheme": "background-1",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "style_with_3Pa49C": {
+      "type": "style-with",
+      "blocks": {
+        "look_rw3RJN": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/IMG_6801_2.jpg",
+            "caption": "Ralph + Carhartt jackets"
+          }
+        },
+        "look_h4HiMW": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/IMG_6808.heic",
+            "caption": "Carhartt Jacket Active + Levis Jeans"
+          }
+        },
+        "look_qPag6B": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/IMG_7605_da47194f-da40-46e4-925e-37043028597a.jpg",
+            "caption": "Burberry Trench coat + Polo bear cap"
+          }
+        },
+        "look_rGhjfY": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/IMG_5852.jpg",
+            "caption": "Ralph Sitting Bear Knit"
+          }
+        },
+        "look_Uh4tB6": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/IMG_6110_2.jpg",
+            "caption": "Levis + Carhartt Active jacket"
+          }
+        },
+        "look_UQMDFk": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/IMG_7246_2.jpg",
+            "caption": "Ralph  Jacket + Stussy Ringer tee"
+          }
+        },
+        "look_A8jPGe": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/IMG_7142_2.jpg",
+            "caption": "Adidas CNY jacket + NY Knit"
+          }
+        },
+        "look_KYaeGN": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/IMG_7078_2.jpg",
+            "caption": "Oakley Software Shirts"
+          }
+        },
+        "look_mVcAHE": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/IMG_6220.jpg",
+            "caption": "Oakley software hoodie"
+          }
+        },
+        "look_TPfPVg": {
+          "type": "look",
+          "settings": {
+            "image": "shopify://shop_images/IMG_5843_2.jpg",
+            "caption": "Ralph Knitwear"
+          }
+        }
+      },
+      "block_order": [
+        "look_rw3RJN",
+        "look_h4HiMW",
+        "look_qPag6B",
+        "look_rGhjfY",
+        "look_Uh4tB6",
+        "look_UQMDFk",
+        "look_A8jPGe",
+        "look_KYaeGN",
+        "look_mVcAHE",
+        "look_TPfPVg"
+      ],
+      "disabled": true,
+      "custom_css": [],
+      "name": "Styled look strip",
+      "settings": {
+        "heading": "MONTHLY lookbook",
+        "subheading": "Styling our top picks"
+      }
+    }
+  },
+  "order": [
+    "image_banner_rAcCEt",
+    "17827117711132a736",
+    "banner",
+    "custom_liquid_YjRgBe",
+    "product-grid",
+    "custom_liquid_d3GcFK",
+    "style_with_3Pa49C"
+  ]
+}

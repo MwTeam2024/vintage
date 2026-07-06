@@ -1,0 +1,270 @@
+{% stylesheet %}
+.rhode-reviews {
+  padding: 56px 0;
+}
+.rhode-reviews__inner {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+.rhode-reviews__head {
+  text-align: center;
+  margin-bottom: 28px;
+}
+.rhode-reviews__eyebrow {
+  margin: 0 0 8px;
+  font-size: 11px;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  opacity: .65;
+}
+.rhode-reviews__title {
+  margin: 0;
+  font-size: clamp(22px, 3vw, 34px);
+  line-height: 1.05;
+  letter-spacing: -.02em;
+}
+.rhode-reviews__sub {
+  margin: 10px auto 0;
+  max-width: 520px;
+  font-size: 14px;
+  line-height: 1.5;
+  opacity: .72;
+}
+.rhode-reviews__track {
+  display: grid;
+  grid-template-columns: repeat({{ section.settings.columns_desktop }}, minmax(0,1fr));
+  gap: 14px;
+}
+.rhode-reviews__card {
+  position: relative;
+  background: rgba(255,255,255,.72);
+  border: 1px solid rgba(0,0,0,.08);
+  border-radius: 18px;
+  overflow: hidden;
+  backdrop-filter: blur(8px);
+  min-height: 100%;
+}
+.rhode-reviews__media {
+  aspect-ratio: 4/5;
+  overflow: hidden;
+}
+.rhode-reviews__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.rhode-reviews__content {
+  padding: 18px 18px 16px;
+}
+.rhode-reviews__quote {
+  margin: 0 0 14px;
+  font-size: 15px;
+  line-height: 1.6;
+  letter-spacing: .01em;
+}
+.rhode-reviews__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.rhode-reviews__name {
+  font-size: 11px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  opacity: .72;
+}
+.rhode-reviews__stars {
+  font-size: 12px;
+  letter-spacing: .16em;
+  opacity: .58;
+  white-space: nowrap;
+}
+.rhode-reviews__foot {
+  text-align: center;
+  margin-top: 22px;
+}
+.rhode-reviews__count {
+  font-size: 12px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  opacity: .68;
+}
+.rhode-reviews.color-scheme-1 .rhode-reviews__card,
+.rhode-reviews.color-scheme-2 .rhode-reviews__card,
+.rhode-reviews.color-scheme-3 .rhode-reviews__card,
+.rhode-reviews.color-scheme-4 .rhode-reviews__card,
+.rhode-reviews.color-scheme-5 .rhode-reviews__card {
+  background: color-mix(in srgb, rgb(var(--color-background)) 88%, transparent);
+  border-color: rgba(var(--color-foreground),.08);
+}
+@media screen and (max-width: 749px) {
+  .rhode-reviews {
+    padding: 40px 0;
+  }
+  .rhode-reviews__inner {
+    padding: 0 14px;
+  }
+  .rhode-reviews__track {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 82%;
+    overflow-x: auto;
+    gap: 12px;
+    padding-bottom: 4px;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+  }
+  .rhode-reviews__track::-webkit-scrollbar {
+    display: none;
+  }
+  .rhode-reviews__card {
+    scroll-snap-align: start;
+  }
+}
+{% endstylesheet %}
+
+<section class="rhode-reviews color-{{ section.settings.color_scheme }}">
+  <div class="rhode-reviews__inner">
+    {% if section.settings.title != blank or section.settings.subtitle != blank %}
+      <div class="rhode-reviews__head">
+        {% if section.settings.eyebrow != blank %}
+          <p class="rhode-reviews__eyebrow">{{ section.settings.eyebrow }}</p>
+        {% endif %}
+        {% if section.settings.title != blank %}
+          <h2 class="rhode-reviews__title">{{ section.settings.title }}</h2>
+        {% endif %}
+        {% if section.settings.subtitle != blank %}
+          <div class="rhode-reviews__sub">{{ section.settings.subtitle }}</div>
+        {% endif %}
+      </div>
+    {% endif %}
+
+    <div class="rhode-reviews__track">
+      {% for block in section.blocks %}
+        <div class="rhode-reviews__card" {{ block.shopify_attributes }}>
+          {% if block.settings.image != blank %}
+            <div class="rhode-reviews__media">
+              {{
+                block.settings.image
+                | image_url: width: 900
+                | image_tag: loading: 'lazy', widths: '320, 480, 640, 900'
+              }}
+            </div>
+          {% endif %}
+          <div class="rhode-reviews__content">
+            {% if block.settings.quote != blank %}
+              <p class="rhode-reviews__quote">“{{ block.settings.quote }}”</p>
+            {% endif %}
+            <div class="rhode-reviews__meta">
+              {% if block.settings.name != blank %}
+                <span class="rhode-reviews__name">{{ block.settings.name }}</span>
+              {% endif %}
+              {% if block.settings.show_stars %}
+                <span class="rhode-reviews__stars">★★★★★</span>
+              {% endif %}
+            </div>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+
+    {% if section.settings.footer_text != blank %}
+      <div class="rhode-reviews__foot">
+        <div class="rhode-reviews__count">{{ section.settings.footer_text }}</div>
+      </div>
+    {% endif %}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Rhode review strip",
+  "tag": "section",
+  "class": "section",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "Loved by our customers"
+    },
+    {
+      "type": "text",
+      "id": "title",
+      "label": "Heading",
+      "default": "What they’re saying"
+    },
+    {
+      "type": "textarea",
+      "id": "subtitle",
+      "label": "Subheading",
+      "default": "A curated edit of customer love, styled to feel like part of the brand."
+    },
+    {
+      "type": "text",
+      "id": "footer_text",
+      "label": "Footer text",
+      "default": "Over 2,500 5-star reviews"
+    },
+    {
+      "type": "range",
+      "id": "columns_desktop",
+      "label": "Desktop columns",
+      "min": 2,
+      "max": 4,
+      "step": 1,
+      "default": 3
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "Color scheme",
+      "default": "scheme-1"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "review",
+      "name": "Review",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Customer image"
+        },
+        {
+          "type": "textarea",
+          "id": "quote",
+          "label": "Quote",
+          "default": "Best vintage pieces I’ve bought in a long time."
+        },
+        {
+          "type": "text",
+          "id": "name",
+          "label": "Name",
+          "default": "Verified customer"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_stars",
+          "label": "Show stars",
+          "default": false
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Rhode review strip",
+      "blocks": [
+        { "type": "review" },
+        { "type": "review" },
+        { "type": "review" }
+      ]
+    }
+  ]
+}
+{% endschema %}
