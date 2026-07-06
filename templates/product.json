@@ -347,41 +347,6 @@
         "show_text_below": false
       }
     },
-    "ss_scrolling_announcement_bar_GjgbVJ": {
-      "type": "ss-scrolling-announcement-bar",
-      "blocks": {
-        "text_UFpLiR": {
-          "type": "text",
-          "disabled": true,
-          "settings": {
-            "text": "Free Shipping on all AUS orders made by 8pm AEDT"
-          }
-        },
-        "text_AUHnVh": {
-          "type": "text",
-          "disabled": true,
-          "settings": {
-            "text": "Afterpay available now !"
-          }
-        }
-      },
-      "block_order": [
-        "text_UFpLiR",
-        "text_AUHnVh"
-      ],
-      "settings": {
-        "insert_css_class_target": ".header, .pageheader, .section-header, #announcement, .toolbar, .header__wrapper",
-        "text_size": 12,
-        "ss_font_family": "roboto_n4",
-        "link": "",
-        "animation_duration": 44,
-        "bg": "#ffffff",
-        "text_color": "#121212",
-        "hover_opacity": 85,
-        "padding_horizontal": 2,
-        "padding_vertical": 1.5
-      }
-    },
     "17548183748178f871": {
       "type": "apps",
       "blocks": {
@@ -417,7 +382,6 @@
     "rich_text_HeCXeh",
     "175541233023ec2f4e",
     "image_banner_Y66TNH",
-    "ss_scrolling_announcement_bar_GjgbVJ",
     "17548183748178f871"
   ]
 }

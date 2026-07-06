@@ -1,3 +1,4 @@
+{%- unless request.page_type == 'product' -%}
 <style>
 
   {{ section.settings.ss_font_family | font_face: font_display: 'swap' }}
@@ -305,3 +306,4 @@
   ]
 }
 {% endschema %}
+{%- endunless -%}
